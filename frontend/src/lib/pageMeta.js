@@ -1,0 +1,70 @@
+export const PAGES = {
+  overview: {
+    num: "01",
+    label: "Briefing",
+    eyebrow: "01 · Briefing",
+    title: "National briefing",
+    subtitle:
+      "A prioritized water-stress picture with the trained model's results in the open.",
+    icon: "M4 13h6V4H4v9Zm0 7h6v-5H4v5Zm10 0h6V11h-6v9Zm0-16v5h6V4h-6Z",
+  },
+  districts: {
+    num: "02",
+    label: "Districts",
+    eyebrow: "02 · District explorer",
+    title: "District profile",
+    subtitle: "Stress, access, growth, and the suggested response for every district.",
+    icon: "M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Zm0-8.5A2.5 2.5 0 1 1 12 7a2.5 2.5 0 0 1 0 5.5Z",
+  },
+  model: {
+    num: "03",
+    label: "Model lab",
+    eyebrow: "03 · Model lab",
+    title: "Trained model results",
+    subtitle: "",
+    icon: "M9 3v2.2A7 7 0 0 0 5.2 9H3v6h2.2A7 7 0 0 0 9 18.8V21h6v-2.2A7 7 0 0 0 18.8 15H21V9h-2.2A7 7 0 0 0 15 5.2V3H9Zm3 5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z",
+  },
+  audit: {
+    num: "04",
+    label: "Audit",
+    eyebrow: "04 · Validation",
+    title: "Model audit",
+    subtitle: "",
+    icon: "M12 2 4 5v6c0 5.2 3.4 9.2 8 11 4.6-1.8 8-5.8 8-11V5l-8-3Zm-1 13.4-3.3-3.3 1.4-1.4 1.9 1.9 4.5-4.5 1.4 1.4-5.9 5.9Z",
+  },
+  planner: {
+    num: "05",
+    label: "Planner",
+    eyebrow: "05 · Scenario",
+    title: "Coverage planner",
+    subtitle: "Estimate how improved access changes the household water shortfall.",
+    icon: "M4 6h16v2H4V6Zm0 5h10v2H4v-2Zm0 5h16v2H4v-2Zm13-6.5V6h-2v3.5h-3v2h8v-2h-3Z",
+  },
+  data: {
+    num: "06",
+    label: "Data",
+    eyebrow: "06 · Reference",
+    title: "District dataset",
+    subtitle: "Search, filter, export, and inspect the train/holdout composition.",
+    icon: "M4 4h16v16H4V4Zm2 3v2h12V7H6Zm0 4v2h12v-2H6Zm0 4v2h8v-2H6Z",
+  },
+  admin: {
+    num: "07",
+    label: "Admin",
+    eyebrow: "07 · Administration",
+    title: "Admin console",
+    subtitle: "Accounts, roles, and sign-in activity for this deployment.",
+    icon: "M12 2 4 5v6c0 5.2 3.4 9.2 8 11 4.6-1.8 8-5.8 8-11V5l-8-3Zm0 4.5a3 3 0 1 1 0 6 3 3 0 0 1 0-6Zm0 12.4a7.8 7.8 0 0 1-4.6-1.6c.6-1.5 2.4-2.6 4.6-2.6s4 1.1 4.6 2.6a7.8 7.8 0 0 1-4.6 1.6Z",
+    adminOnly: true,
+  },
+};
+
+export const PAGE_ORDER = [
+  "overview",
+  "districts",
+  "model",
+  "audit",
+  "planner",
+  "data",
+  "admin",
+];
